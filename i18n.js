@@ -162,7 +162,11 @@
       "dl.note": "Hozircha faqat Android uchun. iPhone versiyasi tez orada.",
       "dl.appSub": "O‘quvchi ilovasi",
       "dl.status": "O‘rnatilmoqda…",
-      "dl.qr": "Telefon kamerasi bilan skanerlang"
+      "dl.qr": "Telefon kamerasi bilan skanerlang",
+
+      "float.title": "Acadium ilovasi",
+      "float.btn": "Yuklab olish",
+      "float.close": "Yopish"
     },
 
     /* ================= РУССКИЙ ================= */
@@ -317,7 +321,11 @@
       "dl.note": "Пока только для Android. Версия для iPhone скоро.",
       "dl.appSub": "Приложение ученика",
       "dl.status": "Установка…",
-      "dl.qr": "Отсканируйте камерой телефона"
+      "dl.qr": "Отсканируйте камерой телефона",
+
+      "float.title": "Приложение Acadium",
+      "float.btn": "Скачать",
+      "float.close": "Закрыть"
     },
 
     /* ================= ENGLISH ================= */
@@ -472,7 +480,11 @@
       "dl.note": "Android only for now. iPhone version coming soon.",
       "dl.appSub": "Student app",
       "dl.status": "Installing…",
-      "dl.qr": "Scan with your phone camera"
+      "dl.qr": "Scan with your phone camera",
+
+      "float.title": "Acadium app",
+      "float.btn": "Download",
+      "float.close": "Close"
     }
   };
 

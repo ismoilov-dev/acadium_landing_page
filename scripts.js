@@ -205,21 +205,30 @@
     (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);   // iPadOS
   if (isIOS) document.documentElement.classList.add("is-ios");
 
-  /* ---------- 10. Mobil suzuvchi tugma: hero'dan keyin chiqadi, yuklab olish/forma bo'limida yashirinadi ---------- */
+  /* ---------- 10. Suzuvchi ilova banneri: hero'dan keyin chiqadi, yuklab olish/forma bo'limida yashirinadi ---------- */
   const dlFloat = document.getElementById("dlFloat");
   if (dlFloat) {
     const hideZones = ["download", "contact"].map((id) => document.getElementById(id)).filter(Boolean);
+    const focusables = dlFloat.querySelectorAll("a, button");
+    // Yopilgan bo'lsa shu sessiyada qayta chiqmaydi (storage bloklangan bo'lsa ham ishlayveradi)
+    let closed = false;
+    try { closed = sessionStorage.getItem("dlFloatClosed") === "1"; } catch (e) {}
     // Bo'lim ekranda ko'rinib turibdimi (qisman bo'lsa ham)
     const visible = (el) => {
       const r = el.getBoundingClientRect();
       return r.top < window.innerHeight && r.bottom > 0;
     };
     const update = () => {
-      const show = window.scrollY > 480 && !hideZones.some(visible);
+      const show = !closed && window.scrollY > 480 && !hideZones.some(visible);
       dlFloat.classList.toggle("is-shown", show);
       dlFloat.setAttribute("aria-hidden", String(!show));
-      dlFloat.tabIndex = show ? 0 : -1;
+      focusables.forEach((el) => { el.tabIndex = show ? 0 : -1; });
     };
+    document.getElementById("dlFloatClose").addEventListener("click", () => {
+      closed = true;
+      try { sessionStorage.setItem("dlFloatClosed", "1"); } catch (e) {}
+      update();
+    });
     window.addEventListener("scroll", update, { passive: true });
     window.addEventListener("resize", update);
     update();
