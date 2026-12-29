@@ -172,7 +172,6 @@
       "cta.invalid": "Barcha maydonlarni to‘ldiring: telefon raqam kamida 9 ta raqamdan iborat bo‘lsin.",
       "cta.success": "Rahmat, {name}! So‘rovingiz qabul qilindi — tez orada bog‘lanamiz.",
       "cta.error": "Kechirasiz, so‘rov yuborilmadi. Iltimos, qayta urinib ko‘ring yoki Telegram orqali yozing.",
-      "cta.subject": "Acadium — yangi demo so‘rovi",
 
       "footer.desc": "Ta’lim muassasalari, maktablar va o‘quv markazlari uchun CRM, davomat, uy vazifasi va monitoring — bitta platformada.",
       "footer.ariaLinks": "Huquqiy havolalar",
@@ -369,7 +368,6 @@
       "cta.invalid": "Заполните все поля: номер телефона должен содержать минимум 9 цифр.",
       "cta.success": "Спасибо, {name}! Заявка принята — скоро свяжемся.",
       "cta.error": "Извините, заявка не отправилась. Попробуйте ещё раз или напишите нам в Telegram.",
-      "cta.subject": "Acadium — новая заявка на демо",
 
       "footer.desc": "CRM, посещаемость, домашние задания и мониторинг для школ и образовательных учреждений — всё на одной платформе.",
       "footer.ariaLinks": "Правовые ссылки",
@@ -566,7 +564,6 @@
       "cta.invalid": "Please fill in every field: the phone number needs at least 9 digits.",
       "cta.success": "Thank you, {name}! Your request has been received — we will contact you shortly.",
       "cta.error": "Sorry, the request was not sent. Please try again or write to us on Telegram.",
-      "cta.subject": "Acadium — new demo request",
 
       "footer.desc": "CRM, attendance, homework and parent monitoring for schools and educational institutions — on a single platform.",
       "footer.ariaLinks": "Legal links",
@@ -668,8 +665,6 @@
     });
 
     // Formaning email sarlavhasi va til belgisi
-    const subject = document.querySelector('input[name="_subject"]');
-    if (subject) subject.value = t("cta.subject");
     const leadLang = document.getElementById("leadLang");
     if (leadLang) leadLang.value = current;
 

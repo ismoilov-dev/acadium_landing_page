@@ -135,7 +135,7 @@
   }
   moveThumb();
 
-  /* ---------- 7. Forma submit (FormSubmit orqali emailga yuboriladi) ---------- */
+  /* ---------- 7. Forma submit (worker.js orqali emailga yuboriladi) ---------- */
   const form = document.getElementById("leadForm");
   const msg = document.getElementById("formMsg");
   const submitBtn = form.querySelector('button[type="submit"]');
@@ -174,12 +174,12 @@
     showMsg(null);
 
     try {
-      // FormSubmit AJAX endpoint — forma action\u2019idagi email manzilga yuboradi
-      const endpoint = form.action.replace("formsubmit.co/", "formsubmit.co/ajax/");
-      const res = await fetch(endpoint, {
+      // worker.js so'rovni emailga yuboradi. Javob kelmasa forma qotib qolmaydi: 20 soniyada to'xtaydi
+      const res = await fetch(form.action, {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify(data),
+        signal: AbortSignal.timeout(20000),
       });
       const result = await res.json().catch(() => ({}));
 
@@ -188,8 +188,6 @@
       showMsg("cta.success", { name: data.name });
       form.reset();
       // reset yashirin maydonlarni ham tozalaydi — joriy tilga qayta to'ldiramiz
-      const subject = form.querySelector('input[name="_subject"]');
-      if (subject) subject.value = t("cta.subject");
       const leadLang = document.getElementById("leadLang");
       if (leadLang && window.I18N) leadLang.value = window.I18N.lang;
     } catch (err) {

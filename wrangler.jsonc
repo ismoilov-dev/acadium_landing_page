@@ -1,9 +1,16 @@
 {
-  // Cloudflare Workers static assets: build kerak emas, papka qanday bo'lsa shunday joylanadi
+  // Cloudflare Workers: statik fayllar + worker.js (demo formasi). Build kerak emas
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "acadium-landing",
   "compatibility_date": "2026-10-01",
-  "assets": { "directory": "." },
+  "main": "worker.js",
+  "assets": { "directory": ".", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  // Demo so'rovlari shu manzilga keladi (Cloudflare Email Service'da tasdiqlangan bo'lishi shart)
+  "vars": { "DEMO_TO": "ismatismoilov709@gmail.com", "DEMO_FROM": "demo@acadium.uz" },
+  "send_email": [{ "name": "EMAIL", "allowed_destination_addresses": ["ismatismoilov709@gmail.com"] }],
+  // Bitta IP'dan daqiqasiga 5 ta so'rov
+  "ratelimits": [{ "name": "DEMO_LIMIT", "namespace_id": "1001", "simple": { "limit": 5, "period": 60 } }],
+  "observability": { "enabled": true },
   "workers_dev": true,
   "routes": [
     { "pattern": "acadium.uz", "custom_domain": true },
