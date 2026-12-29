@@ -3,5 +3,10 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "acadium-landing",
   "compatibility_date": "2026-10-01",
-  "assets": { "directory": "." }
+  "assets": { "directory": "." },
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "acadium.uz", "custom_domain": true },
+    { "pattern": "www.acadium.uz", "custom_domain": true }
+  ]
 }
