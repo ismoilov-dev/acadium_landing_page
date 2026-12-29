@@ -1,0 +1,7 @@
+{
+  // Cloudflare Workers static assets: build kerak emas, papka qanday bo'lsa shunday joylanadi
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "acadium-landing",
+  "compatibility_date": "2026-10-01",
+  "assets": { "directory": "." }
+}
