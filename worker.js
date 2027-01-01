@@ -47,6 +47,11 @@ async function demo(request, env) {
 
 export default {
   fetch(request, env) {
-    return new URL(request.url).pathname === "/api/demo" ? demo(request, env) : env.ASSETS.fetch(request);
+    const url = new URL(request.url);
+    if (url.pathname === "/api/demo") return demo(request, env);
+    // Qidiruv tizimlari uchun bitta asosiy manzil: https://acadium.uz
+    if (url.hostname === "www.acadium.uz" || (url.hostname === "acadium.uz" && url.protocol === "http:"))
+      return Response.redirect(`https://acadium.uz${url.pathname}${url.search}`, 301);
+    return env.ASSETS.fetch(request);
   },
 };

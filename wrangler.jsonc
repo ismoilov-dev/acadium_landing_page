@@ -1,10 +1,12 @@
 {
-  // Cloudflare Workers: statik fayllar + worker.js (demo formasi). Build kerak emas
+  // Cloudflare Workers: statik fayllar + worker.js (demo formasi). ru/, en/ va sitemap.xml ni build-pages.mjs yasaydi
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "acadium-landing",
   "compatibility_date": "2026-10-01",
   "main": "worker.js",
-  "assets": { "directory": ".", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "build": { "command": "node build-pages.mjs" },
+  "dev": { "host": "localhost" },
+  "assets": { "directory": ".", "binding": "ASSETS", "run_worker_first": ["/", "/ru/*", "/en/*", "/about/*", "/api/*"] },
   // Demo so'rovlari shu manzilga keladi (Cloudflare Email Service'da tasdiqlangan bo'lishi shart)
   "vars": { "DEMO_TO": "ismatismoilov709@gmail.com", "DEMO_FROM": "demo@acadium.uz" },
   "send_email": [{ "name": "EMAIL", "allowed_destination_addresses": ["ismatismoilov709@gmail.com"] }],
