@@ -1015,3 +1015,17 @@ img, svg { max-width: 100%; display: block; }
   .tab { padding: 10px 2px; font-size: .74rem; }
   #tab-student, #tab-parent { min-width: max-content; }
 }
+
+/* ---------- "Acadium haqida" sahifasi (about.mjs) ---------- */
+.about { padding: 150px 0 80px; }
+.about article { max-width: 780px; }
+.about h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 600; line-height: 1.08; letter-spacing: -.03em; }
+.about-lead { margin-top: 20px; font-size: 1.2rem; color: var(--ink-soft); }
+.about section { margin-top: 44px; }
+.about h2 { font-size: 1.5rem; font-weight: 600; letter-spacing: -.02em; }
+.about section p { margin-top: 12px; color: var(--ink-soft); }
+.about section ul { display: grid; gap: 8px; margin-top: 14px; padding-left: 1.2em; list-style: disc; color: var(--ink-soft); }
+.about-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 48px; }
+.about-cta { margin-left: auto; }
+.about-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 28px; color: var(--ink-soft); }
+.about-foot nav { display: flex; gap: 16px; }

@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<!-- build-pages.mjs yasagan: qo'lda tahrirlamang -->
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="meta.title">Acadium — CRM для учебных центров и школ</title>
+  <meta name="description" data-i18n-content="meta.description" content="Acadium — CRM для учебного центра и школы: посещаемость, расписание, домашние задания, оценки и экзамены. Родитель видит всё в телефоне. Запросите демо." />
+
+  <meta name="theme-color" content="#f5f6fa" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="512x512" href="/logo-mark.png" />
+  <link rel="apple-touch-icon" href="/logo-mark.png" />
+
+  <!-- seo:start -->
+  <link rel="canonical" href="https://acadium.uz/ru/" />
+  <link rel="alternate" hreflang="uz" href="https://acadium.uz/" />
+  <link rel="alternate" hreflang="ru" href="https://acadium.uz/ru/" />
+  <link rel="alternate" hreflang="en" href="https://acadium.uz/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://acadium.uz/" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Acadium" />
+  <meta property="og:url" content="https://acadium.uz/ru/" />
+  <meta property="og:title" content="Acadium — CRM для учебных центров и школ" />
+  <meta property="og:description" content="Acadium — CRM для учебного центра и школы: посещаемость, расписание, домашние задания, оценки и экзамены. Родитель видит всё в телефоне. Запросите демо." />
+  <meta property="og:image" content="https://acadium.uz/og-ru.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Acadium — CRM для учебных центров и школ" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:locale:alternate" content="uz_UZ" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://acadium.uz/#org","name":"Acadium","url":"https://acadium.uz/","logo":"https://acadium.uz/logo-mark.png","email":"demo@acadium.uz","areaServed":{"@type":"Country","name":"Uzbekistan"},"description":"Acadium — это CRM-система для учебных центров и школ Узбекистана. Посещаемость, расписание, домашние задания, оценки и экзамены ведутся в одной веб-панели, а ученик и родитель видят результат в Android-приложении.","disambiguatingDescription":"Проект acadium.uz из Узбекистана. Не связан с зарубежной онлайн-платформой acadium.com.","sameAs":["https://awards.gov.uz/uz/ecosystem/startups-directory/3371","https://new.startupbase.uz/uz/ecosystem/startups-directory/3371","https://t.me/Ismoilovf_dev"]},{"@type":"WebSite","@id":"https://acadium.uz/#site","name":"Acadium","url":"https://acadium.uz/","inLanguage":["uz","ru","en"],"publisher":{"@id":"https://acadium.uz/#org"}},{"@type":"SoftwareApplication","name":"Acadium","url":"https://acadium.uz/ru/","inLanguage":"ru","description":"Acadium — CRM для учебного центра и школы: посещаемость, расписание, домашние задания, оценки и экзамены. Родитель видит всё в телефоне. Запросите демо.","applicationCategory":"BusinessApplication","operatingSystem":"Web, Android 7.0+","image":"https://acadium.uz/og-ru.png","publisher":{"@id":"https://acadium.uz/#org"}},{"@type":"FAQPage","url":"https://acadium.uz/ru/","inLanguage":"ru","mainEntity":[{"@type":"Question","name":"Что такое Acadium?","acceptedAnswer":{"@type":"Answer","text":"Acadium — это CRM-система для учебных центров и школ Узбекистана. Посещаемость, расписание, домашние задания, оценки и экзамены ведутся в одной веб-панели, а ученик и родитель видят результат в Android-приложении."}},{"@type":"Question","name":"Сколько это стоит?","acceptedAnswer":{"@type":"Answer","text":"Цена зависит от размера учреждения. Рассчитаем её для вас во время демо."}},{"@type":"Question","name":"Как проходит демо?","acceptedAnswer":{"@type":"Answer","text":"Вы оставляете номер, мы связываемся в течение 24 часов и показываем систему на примере вашей школы или центра."}},{"@type":"Question","name":"Может ли ученик отметиться из дома?","acceptedAnswer":{"@type":"Answer","text":"Нет. Если геопозиция вне территории центра, сервер не примет отметку. Радиус вы задаёте сами."}},{"@type":"Question","name":"Работает ли на iPhone?","acceptedAnswer":{"@type":"Answer","text":"Приложение пока для Android, версия для iPhone скоро. До этого ученик с iPhone может войти через браузер."}},{"@type":"Question","name":"А если у меня двое детей?","acceptedAnswer":{"@type":"Answer","text":"Оба будут в одном приложении, нужного выбираете сверху."}}]}]}</script>
+  <!-- seo:end -->
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Rejimni sahifa chizilishidan oldin qo'yamiz (oq chaqnash bo'lmasin) -->
+  <script>
+    (function () {
+      var t; try { t = localStorage.getItem("acadium-theme"); } catch (e) {}
+      if (t !== "dark" && t !== "light") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = t;
+      // Har tilning o'z manzili bor. Bosh sahifada faqat oldin tanlangan (yoki eski ?lang=) til bo'lsa o'tkazamiz
+      if (location.pathname === "/") {
+        var l = new URLSearchParams(location.search).get("lang");
+        try { l = l || localStorage.getItem("acadium-lang"); } catch (e) {}
+        if (l === "ru" || l === "en") location.replace("/" + l + "/" + location.hash);
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER / NAVBAR ============ -->
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="#top" class="logo" data-i18n-aria-label="nav.ariaHome" aria-label="Acadium — на главную">
+        <img class="logo-mark" src="/glass-mark.webp" alt="" width="40" height="40" />
+        Acadium
+      </a>
+
+      <nav class="main-nav" id="mainNav" data-i18n-aria-label="nav.ariaNav" aria-label="Основная навигация">
+        <ul>
+          <li><a href="#features" data-i18n="nav.features">Возможности</a></li>
+          <li><a href="#how" data-i18n="nav.how">Как это работает</a></li>
+          <li><a href="#download" data-i18n="nav.download">Приложение</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Контакты</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary nav-cta-mobile" data-i18n="nav.cta">Запросить демо</a>
+      </nav>
+
+      <!-- Til tanlash: custom select (UZ / RU / EN) -->
+      <div class="lang" id="langSelect">
+        <button type="button" class="lang-trigger" id="langTrigger"
+                aria-haspopup="listbox" aria-expanded="false" aria-controls="langList"
+                data-i18n-aria-label="nav.ariaLang" aria-label="Выбор языка">
+          <svg class="lang-globe" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/><path d="M3 12h18"/>
+            <path d="M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18Z"/>
+          </svg>
+          <span class="lang-code" id="langCode">UZ</span>
+          <span class="lang-name" id="langName">O‘zbekcha</span>
+          <svg class="lang-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+
+        <ul class="lang-list" id="langList" role="listbox" data-i18n-aria-label="nav.ariaLang" aria-label="Выбор языка">
+          <li class="lang-option is-active" role="option" aria-selected="true" tabindex="-1" data-lang="uz" data-code="UZ">
+            <span class="lang-badge">UZ</span>
+            <span class="lang-label">O‘zbekcha</span>
+            <svg class="lang-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>
+          </li>
+          <li class="lang-option" role="option" aria-selected="false" tabindex="-1" data-lang="ru" data-code="RU">
+            <span class="lang-badge">RU</span>
+            <span class="lang-label">Русский</span>
+            <svg class="lang-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>
+          </li>
+          <li class="lang-option" role="option" aria-selected="false" tabindex="-1" data-lang="en" data-code="EN">
+            <span class="lang-badge">EN</span>
+            <span class="lang-label">English</span>
+            <svg class="lang-check" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>
+          </li>
+        </ul>
+      </div>
+
+      <button type="button" class="theme-btn" id="themeBtn" aria-pressed="false" data-i18n-aria-label="nav.ariaTheme" aria-label="Тёмная тема">
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500Z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M5.300 18.700l1.400-1.400M17.300 6.700l1.400-1.400"/></svg>
+      </button>
+
+      <a href="#contact" class="btn btn-primary nav-cta" data-i18n="nav.cta">Запросить демо</a>
+
+      <button class="burger" id="burger" data-i18n-aria-label="nav.ariaMenuOpen" aria-label="Открыть меню" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-tag load-in" style="--d:0ms" data-i18n="hero.tag">CRM для учебных центров и школ</p>
+          <h1 class="load-in" style="--d:80ms" data-i18n="hero.title">«Мой ребёнок пришёл на урок?»
+Ответ уже в приложении</h1>
+          <p class="hero-lead load-in" style="--d:160ms" data-i18n="hero.lead">Acadium собирает посещаемость, расписание, домашние задания, оценки и экзамены в одном месте. Учитель отмечает один раз, родитель видит у себя в телефоне.</p>
+          <div class="hero-actions load-in" style="--d:240ms">
+            <a href="#contact" class="btn btn-primary btn-lg" data-i18n="hero.demo">Запросить демо</a>
+            <a href="#download" class="btn btn-ghost btn-lg hero-dl">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+              <span data-i18n="hero.download">Скачать приложение</span>
+            </a>
+          </div>
+          <ul class="hero-points load-in" style="--d:320ms">
+            <li data-i18n="hero.p1">Админ-панель</li>
+            <li data-i18n="hero.p2">Приложение для ученика</li>
+            <li data-i18n="hero.p3">Приложение для родителя</li>
+          </ul>
+        </div>
+
+        <!-- Jonli demo: chapda o'qituvchi paneli, o'ngda ota-ona ilovasi (scripts.js, 13-bo'lim) -->
+        <div class="hero-visual load-in" id="demo" style="--d:200ms">
+          <img class="hero-mark" src="/glass-mark.webp" alt="" width="1400" height="1400" />
+          <div class="dash">
+            <div class="dash-top"><p class="dash-title" data-i18n="dash.title">Математика, 14:00</p><span class="try-hint" data-i18n="try.hint">Попробуйте</span></div>
+            <div class="dash-body">
+              <div class="dash-kpis">
+                <div class="kpi"><small data-i18n="dash.present">Пришли</small><strong data-kpi="present">9</strong></div>
+                <div class="kpi"><small data-i18n="dash.late">Опоздали</small><strong data-kpi="late">0</strong></div>
+                <div class="kpi"><small data-i18n="dash.absent">Отсутствуют</small><strong data-kpi="absent">0</strong></div>
+              </div>
+              <div class="dash-rows">
+                <div class="row" data-kid="Aziz" role="group" aria-label="Aziz"><span class="av" aria-hidden="true">A</span><span class="nm">Aziz</span><span class="marks"><button type="button" class="mk mk-present" data-mark="present" aria-pressed="false" data-i18n-aria-label="try.present" aria-label="Пришёл"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg></button><button type="button" class="mk mk-late" data-mark="late" aria-pressed="false" data-i18n-aria-label="try.late" aria-label="Опоздал"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><path d="M12 7.500V12l3 2"/></svg></button><button type="button" class="mk mk-absent" data-mark="absent" aria-pressed="false" data-i18n-aria-label="try.absent" aria-label="Не пришёл"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg></button></span></div>
+                <div class="row" data-kid="Madina" role="group" aria-label="Madina"><span class="av" aria-hidden="true">M</span><span class="nm">Madina</span><span class="marks"><button type="button" class="mk mk-present" data-mark="present" aria-pressed="false" data-i18n-aria-label="try.present" aria-label="Пришёл"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg></button><button type="button" class="mk mk-late" data-mark="late" aria-pressed="false" data-i18n-aria-label="try.late" aria-label="Опоздал"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><path d="M12 7.500V12l3 2"/></svg></button><button type="button" class="mk mk-absent" data-mark="absent" aria-pressed="false" data-i18n-aria-label="try.absent" aria-label="Не пришёл"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg></button></span></div>
+                <div class="row" data-kid="Jasur" role="group" aria-label="Jasur"><span class="av" aria-hidden="true">J</span><span class="nm">Jasur</span><span class="marks"><button type="button" class="mk mk-present" data-mark="present" aria-pressed="false" data-i18n-aria-label="try.present" aria-label="Пришёл"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg></button><button type="button" class="mk mk-late" data-mark="late" aria-pressed="false" data-i18n-aria-label="try.late" aria-label="Опоздал"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><path d="M12 7.500V12l3 2"/></svg></button><button type="button" class="mk mk-absent" data-mark="absent" aria-pressed="false" data-i18n-aria-label="try.absent" aria-label="Не пришёл"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg></button></span></div>
+              </div>
+              <div class="dash-acts">
+                <button type="button" class="act" data-act="grade" data-i18n="try.grade">Поставить 5</button>
+                <button type="button" class="act" data-act="hw" data-i18n="try.hw">Дать задание</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="phone" id="demoPhone">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <p class="phone-head" data-i18n="try.app">Приложение родителя</p>
+              <p class="phone-child" id="demoKid">Aziz</p>
+              <div class="today" id="demoToday" data-s="wait"><small data-i18n="try.today">Урок сегодня</small><b id="demoStatus" data-i18n="try.wait">Ожидается</b><i id="demoTime"></i></div>
+              <div class="feed" id="demoFeed"><p class="feed-empty" data-i18n="try.empty">Здесь появятся оценки и задания</p></div>
+            </div>
+          </div>
+          <span class="spark" id="demoSpark" aria-hidden="true"></span>
+          <span class="tapper" id="demoTap" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MUAMMO ============ -->
+    <section class="section problem" id="problem">
+      <div class="container">
+        <img class="drop d1" src="/drop-peach.webp" alt="" aria-hidden="true" width="700" height="700" loading="lazy" />
+        <div class="section-head reveal">
+          <h2 data-i18n="problem.h2">На что уходит каждый день?</h2>
+          <p data-i18n="problem.lead">Сверху — как сейчас, снизу — как с Acadium.</p>
+        </div>
+
+        <div class="problem-grid">
+          <article class="problem-card reveal">
+            <div class="f-icon t-sky" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-8 8H4l2-3.2A8 8 0 1 1 21 12Z"/><path d="M9 10.5h7M9 14h4"/></svg>
+            </div>
+            <h3 data-i18n="problem.c1t">Telegram-группы</h3>
+            <p data-i18n="problem.c1p">Задания и объявления теряются в чате. Кто прочитал, кто сдал — неизвестно.</p>
+            <p class="fix"><b data-i18n="problem.with">С Acadium</b><span data-i18n="problem.c1f">У каждого задания есть срок и видно, кто его сдал.</span></p>
+          </article>
+          <article class="problem-card reveal">
+            <div class="f-icon t-mint" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16"/></svg>
+            </div>
+            <h3 data-i18n="problem.c2t">Excel-таблицы</h3>
+            <p data-i18n="problem.c2p">Группы обновляются вручную. У каждого администратора свой файл.</p>
+            <p class="fix"><b data-i18n="problem.with">С Acadium</b><span data-i18n="problem.c2f">Ученики, группы и расписание — один список для всех.</span></p>
+          </article>
+          <article class="problem-card reveal">
+            <div class="f-icon t-peach" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M9 4H6a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-3"/><rect x="9" y="2.5" width="6" height="4" rx="1"/><path d="M8 12h8M8 16h5"/></svg>
+            </div>
+            <h3 data-i18n="problem.c3t">Бумажный журнал</h3>
+            <p data-i18n="problem.c3p">Журнал остаётся в аудитории. Чтобы собрать статистику, нужно часами всё переписывать.</p>
+            <p class="fix"><b data-i18n="problem.with">С Acadium</b><span data-i18n="problem.c3f">Отметка ставится на уроке, сводка за день уже готова.</span></p>
+          </article>
+          <article class="problem-card reveal">
+            <div class="f-icon t-blush" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M21 16.5v3a2 2 0 0 1-2.2 2A18 18 0 0 1 2.5 5.200 2 2 0 0 1 4.500 3h3a1.500 1.500 0 0 1 1.500 1.300l.6 3a1.500 1.500 0 0 1-.5 1.400L7.800 10a14 14 0 0 0 6.200 6.200l1.300-1.300a1.500 1.500 0 0 1 1.400-.5l3 .6A1.500 1.500 0 0 1 21 16.500Z"/></svg>
+            </div>
+            <h3 data-i18n="problem.c4t">Звонки родителей</h3>
+            <p data-i18n="problem.c4p">Чтобы ответить на вопрос «мой ребёнок сегодня пришёл?», администратор каждый раз ищет вручную.</p>
+            <p class="fix"><b data-i18n="problem.with">С Acadium</b><span data-i18n="problem.c4f">Родитель открывает приложение и сам видит ответ.</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ XUSUSIYATLAR ============ -->
+    <section class="section features" id="features">
+      <div class="container">
+        <img class="drop d2" src="/drop-mint.webp" alt="" aria-hidden="true" width="700" height="700" loading="lazy" />
+        <img class="drop d3" src="/drop-peach.webp" alt="" aria-hidden="true" width="700" height="700" loading="lazy" />
+        <div class="section-head reveal">
+          <h2 data-i18n="features.h2">Вносится один раз, видно всем</h2>
+          <p data-i18n="features.lead">Администратор, учитель, ученик и родитель работают с одними данными.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature wide reveal">
+            <div class="f-icon t-mint">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            </div>
+            <h3 data-i18n="features.f1t">Посещаемость отмечается сама</h3>
+            <p data-i18n="features.f1p">После начала урока приложение отмечает ученика, если он на территории центра. Расстояние проверяет и сервер. Учитель может отметить и вручную.</p>
+            <div class="fv zone" aria-hidden="true"><span class="z-ring"></span><span class="z-pin"></span><span class="z-kid k1">A</span><span class="z-kid k2">M</span><span class="z-kid k3">J</span><small data-i18n="features.zone">Территория центра</small></div>
+          </article>
+
+          <article class="feature reveal">
+            <div class="f-icon t-peach">
+              <svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg>
+            </div>
+            <h3 data-i18n="features.f2t">Приложение для родителей</h3>
+            <p data-i18n="features.f2p">Был ли на уроке, какая оценка, что осталось сделать. Несколько детей в одном приложении.</p>
+          </article>
+
+          <article class="feature reveal">
+            <div class="f-icon t-sky">
+              <svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z"/><path d="M14 3v6h6"/><path d="m9 15 2 2 4-4"/></svg>
+            </div>
+            <h3 data-i18n="features.f3t">Домашние задания</h3>
+            <p data-i18n="features.f3p">Учитель ставит срок, ученик сдаёт в приложении, оценка там же.</p>
+          </article>
+
+          <article class="feature reveal">
+            <div class="f-icon t-blush">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><path d="M8 13h3M8 17h6"/></svg>
+            </div>
+            <h3 data-i18n="features.f5t">Панель преподавателя</h3>
+            <p data-i18n="features.f5p">Группы, расписание, посещаемость и оценки на одном экране.</p>
+          </article>
+
+          <article class="feature reveal">
+            <div class="f-icon t-mint">
+              <svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg>
+            </div>
+            <h3 data-i18n="features.f6t">Сводка за день</h3>
+            <p data-i18n="features.f6p">Сколько учеников пришли, опоздали или отсутствуют. Просто откройте панель.</p>
+          </article>
+
+          <article class="feature wide reveal">
+            <div class="f-icon t-lilac">
+              <svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.500"/><path d="m9 9 1.500 1.500L13 8M9 15l1.500 1.500L13 14M15.500 9.500h.5M15.500 15.500h.5"/></svg>
+            </div>
+            <h3 data-i18n="features.f4t">Экзамен проверяет система</h3>
+            <p data-i18n="features.f4p">Ученик решает тест в телефоне и сразу видит балл. Результат появляется и у родителя.</p>
+            <div class="fv exam" aria-hidden="true"><div class="ex-q"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6" class=no></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i><i style="--i:13" class=no></i><i style="--i:14"></i><i style="--i:15"></i><i style="--i:16"></i><i style="--i:17"></i><i style="--i:18"></i><i style="--i:19"></i></div><p><span data-i18n="features.exam">Математика</span><b>18/20</b></p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ QANDAY ISHLAYDI ============ -->
+    <section class="section how" id="how">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 data-i18n="how.h2">Как это работает</h2>
+          <p data-i18n="how.lead">Четыре шага от первого ученика до экрана родителя.</p>
+        </div>
+
+        <ol class="timeline">
+          <li class="step reveal">
+            <span class="step-num">1</span>
+            <h3 data-i18n="how.s1t">Учреждение добавляет ученика</h3>
+            <p data-i18n="how.s1p">Администратор или куратор прикрепляет ученика к классу или группе и вводит контакты родителя.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">2</span>
+            <h3 data-i18n="how.s2t">Преподаватель ведёт урок</h3>
+            <p data-i18n="how.s2p">Урок начинается по расписанию, преподаватель открывает класс или группу в панели.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">3</span>
+            <h3 data-i18n="how.s3t">Посещаемость и задания фиксируются</h3>
+            <p data-i18n="how.s3p">Посещаемость отмечена, учитель добавляет задания и оценки.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">4</span>
+            <h3 data-i18n="how.s4t">Родитель видит в приложении</h3>
+            <p data-i18n="how.s4p">Посещаемость, новые задания, оценки и результаты экзаменов.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ ROLLAR (TABS) ============ -->
+    <section class="section roles" id="roles">
+      <div class="container">
+        <img class="drop d4" src="/drop-mint.webp" alt="" aria-hidden="true" width="700" height="700" loading="lazy" />
+        <div class="section-head reveal">
+          <h2 data-i18n="roles.h2">Свой экран для каждой роли</h2>
+          <p data-i18n="roles.lead">Одна база данных, три разных представления.</p>
+        </div>
+
+        <div class="tabs reveal">
+          <div class="tab-list" role="tablist" data-i18n-aria-label="roles.ariaTabs" aria-label="Роли пользователей">
+            <span class="tab-thumb" aria-hidden="true"></span>
+            <button class="tab is-active" role="tab" aria-selected="true" aria-controls="panel-admin" id="tab-admin" data-i18n="roles.tab1">Учреждение и преподаватель</button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="panel-student" id="tab-student" tabindex="-1" data-i18n="roles.tab2">Ученик</button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="panel-parent" id="tab-parent" tabindex="-1" data-i18n="roles.tab3">Родитель</button>
+          </div>
+
+          <div class="tab-panel is-active" role="tabpanel" id="panel-admin" aria-labelledby="tab-admin">
+            <div class="panel-text">
+              <h3 data-i18n="roles.a_h3">Веб-панель: полное управление учебным процессом</h3>
+              <p data-i18n="roles.a_p">Администрация и учителя ведут учеников, группы, расписание, посещаемость и оценки в одном месте.</p>
+              <ul class="checks">
+                <li data-i18n="roles.a_c1">Списки учеников, классов и групп</li>
+                <li data-i18n="roles.a_c2">Расписание уроков</li>
+                <li data-i18n="roles.a_c3">Контроль посещаемости и заданий</li>
+                <li data-i18n="roles.a_c4">Экзамены и результаты</li>
+              </ul>
+            </div>
+            <div class="panel-visual pv-admin" aria-hidden="true">
+              <div class="pv-col">
+                <div class="lesson t-sky"><b data-i18n="dash.row2">Математика, 9 класс</b><small>09:00–10:30</small></div>
+                <div class="lesson tall t-lilac"><b data-i18n="dash.row1">Английский, B1</b><small>16:00–18:00</small></div>
+              </div>
+              <div class="pv-col">
+                <div class="lesson tall t-mint"><b data-i18n="dash.row3">Основы Python</b><small>10:00–12:00</small></div>
+                <div class="lesson t-sky"><b data-i18n="dash.row2">Математика, 9 класс</b><small>14:00–15:30</small></div>
+              </div>
+              <div class="pv-col">
+                <div class="lesson tall t-lilac"><b data-i18n="dash.row1">Английский, B1</b><small>09:00–11:00</small></div>
+                <div class="lesson t-mint"><b data-i18n="dash.row3">Основы Python</b><small>16:00–17:30</small></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-student" aria-labelledby="tab-student" hidden>
+            <div class="panel-text">
+              <h3 data-i18n="roles.s_h3">Мобильное приложение: учёба в порядке</h3>
+              <p data-i18n="roles.s_p">Ученик видит уроки на сегодня, что нужно сдать и какие оценки он получил.</p>
+              <ul class="checks">
+                <li data-i18n="roles.s_c1">Сегодняшние уроки и дедлайны</li>
+                <li data-i18n="roles.s_c2">Сдача заданий прямо в приложении</li>
+                <li data-i18n="roles.s_c3">Оценки и комментарии учителя</li>
+                <li data-i18n="roles.s_c4">Экзамены прямо в телефоне</li>
+              </ul>
+            </div>
+            <div class="panel-visual pv-student" aria-hidden="true">
+              <div class="xp-ring"><span>18/20<small data-i18n="roles.s_ring">экзамен</small></span></div>
+              <div class="xp-list">
+                <div><span data-i18n="dash.row1">Английский, B1</span> <em>5</em></div>
+                <div class="me"><span data-i18n="dash.row2">Математика, 9 класс</span> <em>5</em></div>
+                <div><span data-i18n="dash.row3">Основы Python</span> <em>4</em></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-parent" aria-labelledby="tab-parent" hidden>
+            <div class="panel-text">
+              <h3 data-i18n="roles.p_h3">Мобильное приложение: спокойствие</h3>
+              <p data-i18n="roles.p_p">Родитель следит за посещаемостью, заданиями и результатами ребёнка прямо в приложении, не отвлекая звонками.</p>
+              <ul class="checks">
+                <li data-i18n="roles.p_c1">Пришёл ли сегодня и во сколько</li>
+                <li data-i18n="roles.p_c2">Выданные и сданные задания</li>
+                <li data-i18n="roles.p_c3">Оценки и средний результат</li>
+                <li data-i18n="roles.p_c4">Результаты экзаменов</li>
+              </ul>
+            </div>
+            <div class="panel-visual pv-parent" aria-hidden="true">
+              <div class="month">
+                <span class="a"></span><span class="a"></span><span class="a"></span><span class="l"></span>
+                <span class="a"></span><span class="a"></span><span class="m"></span><span class="a"></span>
+                <span class="a"></span><span class="a"></span><span class="a"></span><span class="a"></span>
+                <span class="l"></span><span class="a"></span><span class="a"></span><span class="a"></span>
+              </div>
+              <p class="month-cap" data-i18n="roles.month">Посещаемость за сентябрь: 88%</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ILOVANI YUKLAB OLISH (APK) ============ -->
+    <section class="section download" id="download">
+      <div class="container dl-box reveal">
+        <div class="dl-copy">
+          <span class="dl-tag">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85a.637.637 0 0 0-.83.22l-1.88 3.24a11.43 11.43 0 0 0-8.94 0L5.65 5.67a.643.643 0 0 0-.87-.2c-.28.18-.37.54-.22.83L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52ZM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Z"/></svg>
+            <span data-i18n="dl.tag">Приложение для Android</span>
+          </span>
+          <h2 data-i18n="dl.h2">Скачайте приложение для ученика и родителя</h2>
+          <p class="dl-lead" data-i18n="dl.lead">Расписание, домашние задания, оценки и экзамены в вашем телефоне. Скачайте и войдите с логином от учебного центра.</p>
+
+          <div class="dl-actions">
+            <a class="btn-download" id="apkLink" href="/downloads/Acadium-1.0.0.apk" download="Acadium-1.0.0.apk" type="application/vnd.android.package-archive">
+              <span class="bd-ic" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+              </span>
+              <span class="bd-text">
+                <small data-i18n="dl.btnSmall">Для Android</small>
+                <b data-i18n="dl.btn">Скачать APK</b>
+              </span>
+            </a>
+            <ul class="dl-meta">
+              <li><span data-i18n="dl.version">Версия</span> <b>1.0.0</b></li>
+              <li><span data-i18n="dl.size">Размер</span> <b>35 MB</b></li>
+              <li><span data-i18n="dl.req">Требуется</span> <b>Android 7.0+</b></li>
+            </ul>
+          </div>
+
+          <ol class="dl-steps">
+            <li>
+              <span class="ds-num">1</span>
+              <div><b data-i18n="dl.s1t">Скачайте</b><small data-i18n="dl.s1p">Нажмите кнопку — файл Acadium.apk загрузится на телефон.</small></div>
+            </li>
+            <li>
+              <span class="ds-num">2</span>
+              <div><b data-i18n="dl.s2t">Разрешите установку</b><small data-i18n="dl.s2p">Откройте файл и разрешите «Установку из неизвестных источников».</small></div>
+            </li>
+            <li>
+              <span class="ds-num">3</span>
+              <div><b data-i18n="dl.s3t">Установите и войдите</b><small data-i18n="dl.s3p">Нажмите «Установить», затем войдите с логином и паролем.</small></div>
+            </li>
+          </ol>
+
+          <p class="dl-note" data-i18n="dl.note">Пока только для Android. Версия для iPhone скоро.</p>
+        </div>
+
+        <div class="dl-visual" aria-hidden="true">
+          <div class="dl-phone">
+            <div class="phone-notch"></div>
+            <div class="dl-screen">
+              <img class="dl-appicon" src="/glass-mark.webp" loading="lazy" alt="" width="84" height="84" />
+              <b class="dl-appname">Acadium</b>
+              <small class="dl-appsub" data-i18n="dl.appSub">Для ученика и родителя</small>
+              <div class="dl-progress"><span></span></div>
+              <small class="dl-status" data-i18n="dl.status">Установка…</small>
+            </div>
+          </div>
+
+          <div class="dl-qr" id="dlQr" hidden>
+            <div class="dl-qr-code" id="dlQrCode"></div>
+            <small data-i18n="dl.qr">Отсканируйте камерой телефона</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SAVOLLAR ============ -->
+    <section class="section faq" id="faq">
+      <div class="container faq-grid">
+        <h2 class="reveal" data-i18n="faq.h2">Частые вопросы</h2>
+        <div class="faq-list reveal">
+          <details name="faq" open><summary><span data-i18n="faq.q0">Что такое Acadium?</span></summary><p data-i18n="faq.a0">Acadium — это CRM-система для учебных центров и школ Узбекистана. Посещаемость, расписание, домашние задания, оценки и экзамены ведутся в одной веб-панели, а ученик и родитель видят результат в Android-приложении.</p></details>
+          <details name="faq"><summary><span data-i18n="faq.q1">Сколько это стоит?</span></summary><p data-i18n="faq.a1">Цена зависит от размера учреждения. Рассчитаем её для вас во время демо.</p></details>
+          <details name="faq"><summary><span data-i18n="faq.q2">Как проходит демо?</span></summary><p data-i18n="faq.a2">Вы оставляете номер, мы связываемся в течение 24 часов и показываем систему на примере вашей школы или центра.</p></details>
+          <details name="faq"><summary><span data-i18n="faq.q3">Может ли ученик отметиться из дома?</span></summary><p data-i18n="faq.a3">Нет. Если геопозиция вне территории центра, сервер не примет отметку. Радиус вы задаёте сами.</p></details>
+          <details name="faq"><summary><span data-i18n="faq.q4">Работает ли на iPhone?</span></summary><p data-i18n="faq.a4">Приложение пока для Android, версия для iPhone скоро. До этого ученик с iPhone может войти через браузер.</p></details>
+          <details name="faq"><summary><span data-i18n="faq.q5">А если у меня двое детей?</span></summary><p data-i18n="faq.a5">Оба будут в одном приложении, нужного выбираете сверху.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA / FORMA ============ -->
+    <section class="section cta" id="contact">
+      <div class="container cta-box reveal">
+        <div class="cta-copy">
+          <h2 data-i18n="cta.h2">Посмотрите Acadium на примере вашего центра</h2>
+          <p data-i18n="cta.lead">Оставьте номер, свяжемся в течение 24 часов.</p>
+          <ul class="checks">
+            <li data-i18n="cta.s1">Покажем систему на вашем примере</li>
+            <li data-i18n="cta.s2">Рассчитаем стоимость</li>
+            <li data-i18n="cta.s3">Ответим на вопросы</li>
+          </ul>
+          <a class="btn btn-ghost cta-tg" href="https://t.me/Ismoilovf_dev" target="_blank" rel="noopener" data-i18n="cta.tg">Написать в Telegram</a>
+        </div>
+
+        <form class="cta-form" id="leadForm" action="/api/demo" method="POST" novalidate>
+          <label>
+            <span data-i18n="cta.name">Ваше имя</span>
+            <input type="text" name="name" data-i18n-placeholder="cta.namePh" placeholder="Например, Дильшод" required />
+          </label>
+          <label>
+            <span data-i18n="cta.phone">Номер телефона</span>
+            <input type="tel" name="phone" placeholder="+998 90 123 45 67" required />
+          </label>
+          <label>
+            <span data-i18n="cta.center">Название учреждения или школы</span>
+            <input type="text" name="center" data-i18n-placeholder="cta.centerPh" placeholder="Например, Smart School или Bilim Plus" required />
+          </label>
+          <input type="hidden" name="lang" id="leadLang" value="ru" />
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+          <button type="submit" class="btn btn-primary btn-lg" data-i18n="cta.submit">Запросить демо</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#top" class="logo">
+          <img class="logo-mark" src="/glass-mark.webp" alt="" width="40" height="40" />
+          Acadium
+        </a>
+        <p class="footer-desc" data-i18n="footer.desc">CRM, посещаемость, домашние задания и мониторинг для школ и образовательных учреждений — всё на одной платформе.</p>
+      </div>
+
+      <nav class="footer-links" data-i18n-aria-label="footer.ariaLinks" aria-label="Правовые ссылки">
+        <a href="/ru/about/" data-i18n="footer.about">Об Acadium</a>
+        <a href="#" data-i18n="footer.privacy">Политика конфиденциальности</a>
+        <a href="#" data-i18n="footer.terms">Условия использования</a>
+        <a href="#contact" data-i18n="footer.contact">Контакты</a>
+      </nav>
+
+      <div class="socials">
+        <a href="https://t.me/Ismoilovf_dev" target="_blank" rel="noopener" aria-label="Telegram">
+          <svg viewBox="0 0 24 24"><path d="m21.5 4.5-3 15c-.2 1-.9 1.3-1.7.8l-4.6-3.4-2.2 2.1c-.3.3-.5.5-1 .5l.3-4.7 8.6-7.8c.4-.3-.1-.5-.6-.2L6.7 13.5 2.2 12c-1-.3-1-1 .2-1.5l17.7-6.8c.8-.3 1.6.2 1.4 1Z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/ismoilovf_dev/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" class="stroke"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/ismoilov-ismat/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3Zm7 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4Z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Acadium. <span data-i18n="footer.rights">Все права защищены.</span></p>
+    </div>
+  </footer>
+
+  <!-- Pastda suzib turuvchi ilova banneri: APK'ni to'g'ridan-to'g'ri yuklaydi -->
+  <div class="dl-float" id="dlFloat" aria-hidden="true">
+    <img class="logo-mark dl-float-icon" src="/glass-mark.webp" alt="" width="44" height="44" />
+    <span class="dl-float-text">
+      <b data-i18n="float.title">Приложение Acadium</b>
+      <small>Android · 35 MB</small>
+    </span>
+    <a class="dl-float-btn" href="/downloads/Acadium-1.0.0.apk" download="Acadium-1.0.0.apk" type="application/vnd.android.package-archive" tabindex="-1" data-i18n="float.btn">Скачать</a>
+    <button class="dl-float-close" id="dlFloatClose" type="button" tabindex="-1" data-i18n-aria-label="float.close" aria-label="Закрыть">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+
+  <!-- QR-kod generatori (APK havolasi uchun) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+  <script src="/i18n.js"></script>
+  <script src="/scripts.js"></script>
+</body>
+</html>

@@ -12,8 +12,8 @@
   const DICT = {
     /* ================= O'ZBEKCHA ================= */
     uz: {
-      "meta.title": "Acadium — maktab va o‘quv markazlari uchun davomat, baho va ota-ona ilovasi",
-      "meta.description": "Davomat, dars jadvali, uy vazifasi, baho va imtihonlar bitta tizimda. Ota-ona hammasini o‘z telefonida ko‘radi.",
+      "meta.title": "Acadium — o‘quv markazlari va maktablar uchun CRM",
+      "meta.description": "Acadium — o‘quv markazi va maktab uchun CRM: davomat, dars jadvali, uy vazifasi, baho va imtihonlar. Ota-ona hammasini telefonida ko‘radi. Demo so‘rang.",
 
       "nav.features": "Xususiyatlar",
       "nav.how": "Qanday ishlaydi",
@@ -42,6 +42,9 @@
       "features.exam": "Matematika",
       "roles.s_ring": "imtihon",
       "faq.h2": "Ko‘p so‘raladigan savollar",
+      "faq.q0": "Acadium nima?",
+      "faq.a0": "Acadium — O‘zbekistondagi o‘quv markazlari va maktablar uchun CRM tizimi. Davomat, dars jadvali, uy vazifasi, baho va imtihonlar bitta veb-panelda yuritiladi, o‘quvchi va ota-ona esa natijani Android ilovada ko‘radi.",
+      "footer.about": "Acadium haqida",
       "faq.q1": "Narxi qancha?",
       "faq.a1": "Narx muassasa hajmiga qarab belgilanadi. Demo davomida siz uchun hisoblab beramiz.",
       "faq.q2": "Demo qanday o‘tadi?",
@@ -64,7 +67,7 @@
       "nav.ariaMenuOpen": "Menyuni ochish",
       "nav.ariaMenuClose": "Menyuni yopish",
 
-      "hero.tag": "Maktab va o‘quv markazlari uchun",
+      "hero.tag": "O‘quv markazlari va maktablar uchun CRM",
       "hero.title": "“Bolam darsga keldimi?”\nJavobi endi ilovada",
       "hero.lead": "Acadium davomat, dars jadvali, uy vazifasi, baho va imtihonlarni bitta joyga yig‘adi. O‘qituvchi bir marta belgilaydi, ota-ona o‘z telefonida ko‘radi.",
       "hero.demo": "Demo so‘rash",
@@ -208,8 +211,8 @@
 
     /* ================= РУССКИЙ ================= */
     ru: {
-      "meta.title": "Acadium — посещаемость, оценки и приложение для родителей",
-      "meta.description": "Посещаемость, расписание, домашние задания, оценки и экзамены в одной системе. Родитель видит всё в телефоне.",
+      "meta.title": "Acadium — CRM для учебных центров и школ",
+      "meta.description": "Acadium — CRM для учебного центра и школы: посещаемость, расписание, домашние задания, оценки и экзамены. Родитель видит всё в телефоне. Запросите демо.",
 
       "nav.features": "Возможности",
       "nav.how": "Как это работает",
@@ -238,6 +241,9 @@
       "features.exam": "Математика",
       "roles.s_ring": "экзамен",
       "faq.h2": "Частые вопросы",
+      "faq.q0": "Что такое Acadium?",
+      "faq.a0": "Acadium — это CRM-система для учебных центров и школ Узбекистана. Посещаемость, расписание, домашние задания, оценки и экзамены ведутся в одной веб-панели, а ученик и родитель видят результат в Android-приложении.",
+      "footer.about": "Об Acadium",
       "faq.q1": "Сколько это стоит?",
       "faq.a1": "Цена зависит от размера учреждения. Рассчитаем её для вас во время демо.",
       "faq.q2": "Как проходит демо?",
@@ -260,7 +266,7 @@
       "nav.ariaMenuOpen": "Открыть меню",
       "nav.ariaMenuClose": "Закрыть меню",
 
-      "hero.tag": "Для школ и учебных центров",
+      "hero.tag": "CRM для учебных центров и школ",
       "hero.title": "«Мой ребёнок пришёл на урок?»\nОтвет уже в приложении",
       "hero.lead": "Acadium собирает посещаемость, расписание, домашние задания, оценки и экзамены в одном месте. Учитель отмечает один раз, родитель видит у себя в телефоне.",
       "hero.demo": "Запросить демо",
@@ -404,8 +410,8 @@
 
     /* ================= ENGLISH ================= */
     en: {
-      "meta.title": "Acadium — attendance, grades and a parent app for schools",
-      "meta.description": "Attendance, schedule, homework, grades and exams in one system. Parents see it all on their phone.",
+      "meta.title": "Acadium — CRM for learning centers and schools",
+      "meta.description": "Acadium is a CRM for learning centers and schools in Uzbekistan: attendance, schedule, homework, grades and exams, with a parent app. Request a demo.",
 
       "nav.features": "Features",
       "nav.how": "How it works",
@@ -434,6 +440,9 @@
       "features.exam": "Math",
       "roles.s_ring": "exam",
       "faq.h2": "Common questions",
+      "faq.q0": "What is Acadium?",
+      "faq.a0": "Acadium is a CRM for learning centers and schools in Uzbekistan. Attendance, schedule, homework, grades and exams are managed in one web panel, while students and parents follow the results in an Android app.",
+      "footer.about": "About Acadium",
       "faq.q1": "How much does it cost?",
       "faq.a1": "It depends on the size of your institution. We work it out for you during the demo.",
       "faq.q2": "How does the demo work?",
@@ -456,7 +465,7 @@
       "nav.ariaMenuOpen": "Open menu",
       "nav.ariaMenuClose": "Close menu",
 
-      "hero.tag": "For schools and learning centers",
+      "hero.tag": "CRM for learning centers and schools",
       "hero.title": "“Did my child make it to class?”\nThe answer is in the app",
       "hero.lead": "Acadium brings attendance, schedule, homework, grades and exams together. The teacher marks it once, the parent sees it on their phone.",
       "hero.demo": "Request a demo",
@@ -612,25 +621,8 @@
     return str.replace(/\{(\w+)\}/g, (m, name) => (name in vars ? vars[name] : m));
   }
 
-  /* ---------- Boshlang'ich tilni aniqlash ---------- */
-  function detectLang() {
-    // 1) URL: ?lang=ru
-    const fromUrl = new URLSearchParams(location.search).get("lang");
-    if (fromUrl && SUPPORTED.includes(fromUrl.toLowerCase())) return fromUrl.toLowerCase();
-
-    // 2) Oldin tanlangan til
-    try {
-      const saved = localStorage.getItem(STORAGE_KEY);
-      if (saved && SUPPORTED.includes(saved)) return saved;
-    } catch (e) { /* localStorage o'chiq bo'lishi mumkin */ }
-
-    // 3) Brauzer tili
-    const nav = (navigator.languages || [navigator.language || ""])
-      .map((l) => String(l).slice(0, 2).toLowerCase())
-      .find((l) => SUPPORTED.includes(l));
-
-    return nav || DEFAULT_LANG;
-  }
+  /* ---------- Tilni sahifa manzili belgilaydi: / = uz, /ru/, /en/ (build-pages.mjs yasaydi) ---------- */
+  const pageLang = () => document.documentElement.lang;
 
   /* ---------- Sahifadagi barcha matnlarni almashtirish ---------- */
   function apply(lang) {
@@ -675,7 +667,7 @@
   function setLang(lang) {
     if (!SUPPORTED.includes(lang) || lang === current) return;
     try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) { /* ignore */ }
-    apply(lang);
+    location.assign((lang === DEFAULT_LANG ? "/" : `/${lang}/`) + location.hash);
   }
 
   /* ---------- Custom select (dropdown) ---------- */
@@ -750,7 +742,7 @@
 
   function init() {
     initDropdown();
-    apply(detectLang());
+    apply(pageLang());
   }
 
   if (document.readyState === "loading") {
@@ -760,5 +752,5 @@
   }
 
   // Tashqi API — scripts.js shu orqali tarjima oladi
-  window.I18N = { t, setLang, get lang() { return current; }, supported: SUPPORTED };
+  window.I18N = { t, setLang, get lang() { return current; }, supported: SUPPORTED, dict: DICT };
 })();
