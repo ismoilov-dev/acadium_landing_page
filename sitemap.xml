@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://acadium.uz/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://acadium.uz/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://acadium.uz/ru/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://acadium.uz/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://acadium.uz/"/>
+  </url>
+  <url>
+    <loc>https://acadium.uz/ru/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://acadium.uz/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://acadium.uz/ru/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://acadium.uz/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://acadium.uz/"/>
+  </url>
+  <url>
+    <loc>https://acadium.uz/en/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://acadium.uz/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://acadium.uz/ru/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://acadium.uz/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://acadium.uz/"/>
+  </url>
+  <url>
+    <loc>https://acadium.uz/about/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://acadium.uz/about/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://acadium.uz/ru/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://acadium.uz/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://acadium.uz/about/"/>
+  </url>
+  <url>
+    <loc>https://acadium.uz/ru/about/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://acadium.uz/about/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://acadium.uz/ru/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://acadium.uz/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://acadium.uz/about/"/>
+  </url>
+  <url>
+    <loc>https://acadium.uz/en/about/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://acadium.uz/about/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://acadium.uz/ru/about/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://acadium.uz/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://acadium.uz/about/"/>
+  </url>
+</urlset>

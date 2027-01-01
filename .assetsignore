@@ -1,0 +1,11 @@
+# Cloudflare bitta fayl uchun 25 MB dan kattasini olmaydi — APK _redirects orqali GitHub'dan beriladi
+downloads
+.git
+.gitignore
+.assetsignore
+.wrangler
+node_modules
+wrangler.jsonc
+worker.js
+build-pages.mjs
+about.mjs
