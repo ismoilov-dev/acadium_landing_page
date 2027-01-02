@@ -118,6 +118,7 @@ ${a.sections.map(([h, ps, list]) => `      <section>\n        <h2>${text(h)}</h2
       <a href="mailto:demo@acadium.uz">demo@acadium.uz</a>
     </div>
   </footer>
+  <script src="/visit.js" defer></script>
 </body>
 </html>
 `;
