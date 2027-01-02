@@ -8,10 +8,15 @@
   "dev": { "host": "localhost" },
   "assets": { "directory": ".", "binding": "ASSETS", "run_worker_first": ["/", "/ru/*", "/en/*", "/about/*", "/api/*"] },
   // Demo so'rovlari shu manzilga keladi (Cloudflare Email Service'da tasdiqlangan bo'lishi shart)
-  "vars": { "DEMO_TO": "ismatismoilov709@gmail.com", "DEMO_FROM": "demo@acadium.uz" },
+  "vars": { "DEMO_TO": "ismatismoilov709@gmail.com", "DEMO_FROM": "demo@acadium.uz",
+    // Tashriflar shu yerga uzatiladi. Kaliti (backenddagi SITE_VISIT_KEY bilan bir xil): npx wrangler secret put VISIT_KEY
+    "VISIT_API": "https://acadium-backend.duckdns.org/api/v1/site-visits" },
   "send_email": [{ "name": "EMAIL", "allowed_destination_addresses": ["ismatismoilov709@gmail.com"] }],
-  // Bitta IP'dan daqiqasiga 5 ta so'rov
-  "ratelimits": [{ "name": "DEMO_LIMIT", "namespace_id": "1001", "simple": { "limit": 5, "period": 60 } }],
+  // Bitta IP'dan daqiqasiga: 5 ta demo so'rovi, 60 ta sahifa ochish (bitta Wi-Fi'da ko'p odam bo'lishi mumkin)
+  "ratelimits": [
+    { "name": "DEMO_LIMIT", "namespace_id": "1001", "simple": { "limit": 5, "period": 60 } },
+    { "name": "VISIT_LIMIT", "namespace_id": "1002", "simple": { "limit": 60, "period": 60 } }
+  ],
   "observability": { "enabled": true },
   "workers_dev": true,
   "routes": [

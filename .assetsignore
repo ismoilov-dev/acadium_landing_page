@@ -9,3 +9,4 @@ wrangler.jsonc
 worker.js
 build-pages.mjs
 about.mjs
+.dev.vars
