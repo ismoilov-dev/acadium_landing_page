@@ -12,8 +12,8 @@
   const DICT = {
     /* ================= O'ZBEKCHA ================= */
     uz: {
-      "meta.title": "Acadium — o‘quv markazlari va maktablar uchun CRM",
-      "meta.description": "Acadium — o‘quv markazi va maktab uchun CRM: davomat, dars jadvali, uy vazifasi, baho va imtihonlar. Ota-ona hammasini telefonida ko‘radi. Demo so‘rang.",
+      "meta.title": "Acadium — o‘quv markazlari va maktablar uchun ta’lim platformasi",
+      "meta.description": "Acadium — o‘quv markazi va maktab uchun ta’lim platformasi: imtihon, Arena, uy vazifasi, baho, jadval va davomat. Ota-ona natijani telefonida ko‘radi.",
 
       "nav.features": "Xususiyatlar",
       "nav.how": "Qanday ishlaydi",
@@ -43,7 +43,9 @@
       "roles.s_ring": "imtihon",
       "faq.h2": "Ko‘p so‘raladigan savollar",
       "faq.q0": "Acadium nima?",
-      "faq.a0": "Acadium — O‘zbekistondagi o‘quv markazlari va maktablar uchun CRM tizimi. Davomat, dars jadvali, uy vazifasi, baho va imtihonlar bitta veb-panelda yuritiladi, o‘quvchi va ota-ona esa natijani Android ilovada ko‘radi.",
+      "faq.a0": "Acadium — O‘zbekistondagi o‘quv markazlari va maktablar uchun ta’lim platformasi. O‘quvchi darsini, vazifasini va bahosini ilovada ko‘radi, imtihonni telefonida topshiradi, guruhdoshlari bilan Arena’da jonli munozara qiladi. O‘qituvchi va rahbar hammasini veb-panelda boshqaradi, ota-ona natijani telefonida kuzatadi.",
+      "faq.q6": "Acadium oddiy CRM’dan nimasi bilan farq qiladi?",
+      "faq.a6": "CRM asosan mijozlar va to‘lovlar hisobini yuritadi. Acadium esa darsning o‘zi bilan ishlaydi: o‘quvchi testni telefonida topshiradi, tizim uni tekshiradi, ota-ona natijani darhol ko‘radi. Pro tarifida o‘quvchilar uchun Arena (jonli munozara) va markaz uchun moliya bo‘limi ham bor.",
       "footer.about": "Acadium haqida",
       "faq.q1": "Narxi qancha?",
       "faq.a1": "Narx muassasa hajmiga qarab belgilanadi. Demo davomida siz uchun hisoblab beramiz.",
@@ -67,7 +69,7 @@
       "nav.ariaMenuOpen": "Menyuni ochish",
       "nav.ariaMenuClose": "Menyuni yopish",
 
-      "hero.tag": "O‘quv markazlari va maktablar uchun CRM",
+      "hero.tag": "O‘quv markazlari va maktablar uchun platforma",
       "hero.title": "“Bolam darsga keldimi?”\nJavobi endi ilovada",
       "hero.lead": "Acadium davomat, dars jadvali, uy vazifasi, baho va imtihonlarni bitta joyga yig‘adi. O‘qituvchi bir marta belgilaydi, ota-ona o‘z telefonida ko‘radi.",
       "hero.demo": "Demo so‘rash",
@@ -176,7 +178,7 @@
       "cta.success": "Rahmat, {name}! So‘rovingiz qabul qilindi — tez orada bog‘lanamiz.",
       "cta.error": "Kechirasiz, so‘rov yuborilmadi. Iltimos, qayta urinib ko‘ring yoki Telegram orqali yozing.",
 
-      "footer.desc": "Ta’lim muassasalari, maktablar va o‘quv markazlari uchun CRM, davomat, uy vazifasi va monitoring — bitta platformada.",
+      "footer.desc": "O‘quv markazlari va maktablar uchun ta’lim platformasi: imtihon, Arena, uy vazifasi, davomat va ota-ona ilovasi bitta joyda.",
       "footer.ariaLinks": "Huquqiy havolalar",
       "footer.privacy": "Maxfiylik siyosati",
       "footer.terms": "Foydalanish shartlari",
@@ -211,8 +213,8 @@
 
     /* ================= РУССКИЙ ================= */
     ru: {
-      "meta.title": "Acadium — CRM для учебных центров и школ",
-      "meta.description": "Acadium — CRM для учебного центра и школы: посещаемость, расписание, домашние задания, оценки и экзамены. Родитель видит всё в телефоне. Запросите демо.",
+      "meta.title": "Acadium — платформа для учебных центров и школ",
+      "meta.description": "Acadium — образовательная платформа для учебного центра и школы: экзамены, Арена, задания, оценки и посещаемость. Родитель видит результат в телефоне.",
 
       "nav.features": "Возможности",
       "nav.how": "Как это работает",
@@ -242,7 +244,9 @@
       "roles.s_ring": "экзамен",
       "faq.h2": "Частые вопросы",
       "faq.q0": "Что такое Acadium?",
-      "faq.a0": "Acadium — это CRM-система для учебных центров и школ Узбекистана. Посещаемость, расписание, домашние задания, оценки и экзамены ведутся в одной веб-панели, а ученик и родитель видят результат в Android-приложении.",
+      "faq.a0": "Acadium — образовательная платформа для учебных центров и школ Узбекистана. Ученик видит в приложении уроки, задания и оценки, сдаёт экзамены в телефоне и участвует в живых дискуссиях на Арене. Учитель и руководитель управляют всем в веб-панели, а родитель следит за результатом в телефоне.",
+      "faq.q6": "Чем Acadium отличается от обычной CRM?",
+      "faq.a6": "CRM в основном ведёт учёт клиентов и оплат. Acadium работает с самим обучением: ученик сдаёт тест в телефоне, система его проверяет, родитель сразу видит результат. На тарифе Pro есть и Арена (живые дискуссии) для учеников, и финансы для центра.",
       "footer.about": "Об Acadium",
       "faq.q1": "Сколько это стоит?",
       "faq.a1": "Цена зависит от размера учреждения. Рассчитаем её для вас во время демо.",
@@ -266,7 +270,7 @@
       "nav.ariaMenuOpen": "Открыть меню",
       "nav.ariaMenuClose": "Закрыть меню",
 
-      "hero.tag": "CRM для учебных центров и школ",
+      "hero.tag": "Платформа для учебных центров и школ",
       "hero.title": "«Мой ребёнок пришёл на урок?»\nОтвет уже в приложении",
       "hero.lead": "Acadium собирает посещаемость, расписание, домашние задания, оценки и экзамены в одном месте. Учитель отмечает один раз, родитель видит у себя в телефоне.",
       "hero.demo": "Запросить демо",
@@ -375,7 +379,7 @@
       "cta.success": "Спасибо, {name}! Заявка принята — скоро свяжемся.",
       "cta.error": "Извините, заявка не отправилась. Попробуйте ещё раз или напишите нам в Telegram.",
 
-      "footer.desc": "CRM, посещаемость, домашние задания и мониторинг для школ и образовательных учреждений — всё на одной платформе.",
+      "footer.desc": "Образовательная платформа для учебных центров и школ: экзамены, Арена, задания, посещаемость и приложение для родителей.",
       "footer.ariaLinks": "Правовые ссылки",
       "footer.privacy": "Политика конфиденциальности",
       "footer.terms": "Условия использования",
@@ -410,8 +414,8 @@
 
     /* ================= ENGLISH ================= */
     en: {
-      "meta.title": "Acadium — CRM for learning centers and schools",
-      "meta.description": "Acadium is a CRM for learning centers and schools in Uzbekistan: attendance, schedule, homework, grades and exams, with a parent app. Request a demo.",
+      "meta.title": "Acadium — platform for learning centers and schools",
+      "meta.description": "Acadium is a learning platform for centers and schools in Uzbekistan: exams, live debates, homework, grades and attendance, with a parent app.",
 
       "nav.features": "Features",
       "nav.how": "How it works",
@@ -441,7 +445,9 @@
       "roles.s_ring": "exam",
       "faq.h2": "Common questions",
       "faq.q0": "What is Acadium?",
-      "faq.a0": "Acadium is a CRM for learning centers and schools in Uzbekistan. Attendance, schedule, homework, grades and exams are managed in one web panel, while students and parents follow the results in an Android app.",
+      "faq.a0": "Acadium is a learning platform for learning centers and schools in Uzbekistan. Students see their lessons, homework and grades in the app, take exams on their phone and join live debates in the Arena. Teachers and directors run everything from a web panel, and parents follow the results on their phone.",
+      "faq.q6": "How is Acadium different from a regular CRM?",
+      "faq.a6": "A CRM mainly keeps track of clients and payments. Acadium works with the learning itself: students take tests on their phone, the system checks them and parents see the result right away. The Pro plan also adds the Arena (live debates) for students and finance for the center.",
       "footer.about": "About Acadium",
       "faq.q1": "How much does it cost?",
       "faq.a1": "It depends on the size of your institution. We work it out for you during the demo.",
@@ -465,7 +471,7 @@
       "nav.ariaMenuOpen": "Open menu",
       "nav.ariaMenuClose": "Close menu",
 
-      "hero.tag": "CRM for learning centers and schools",
+      "hero.tag": "Platform for learning centers and schools",
       "hero.title": "“Did my child make it to class?”\nThe answer is in the app",
       "hero.lead": "Acadium brings attendance, schedule, homework, grades and exams together. The teacher marks it once, the parent sees it on their phone.",
       "hero.demo": "Request a demo",
@@ -574,7 +580,7 @@
       "cta.success": "Thank you, {name}! Your request has been received — we will contact you shortly.",
       "cta.error": "Sorry, the request was not sent. Please try again or write to us on Telegram.",
 
-      "footer.desc": "CRM, attendance, homework and parent monitoring for schools and educational institutions — on a single platform.",
+      "footer.desc": "A learning platform for centers and schools: exams, live debates, homework, attendance and a parent app in one place.",
       "footer.ariaLinks": "Legal links",
       "footer.privacy": "Privacy policy",
       "footer.terms": "Terms of use",

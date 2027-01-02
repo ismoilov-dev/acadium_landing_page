@@ -1,11 +1,12 @@
 # Acadium
 
-> Acadium (acadium.uz) is a CRM for learning centers and schools in Uzbekistan. Attendance, schedule, homework, grades and exams are managed in one web panel; students and parents follow the results in an Android app. Not affiliated with acadium.com.
+> Acadium (acadium.uz) is a learning platform for learning centers and schools in Uzbekistan. Students take exams on their phone, join live debates (Arena), and see homework and grades in the app; teachers and directors run lessons, schedule and attendance from a web panel; parents follow the results on their phone. Not affiliated with acadium.com.
 
-Acadium — O‘zbekistondagi o‘quv markazlari va maktablar uchun CRM tizimi.
+Acadium — O‘zbekistondagi o‘quv markazlari va maktablar uchun ta’lim platformasi.
 
 - Roles: center director/admin, teacher, student, parent
 - Platforms: web panel (browser), student and parent app for Android 7.0+; iPhone app is not released yet, students can use the browser
+- Exams: taken on the phone or in the browser, tests are checked by the system
 - Attendance: marked by hand on every plan; on Pro and above also marked by the app when the student is inside the center's area, verified by the server
 - Pro plan and above: Finance (payments, debts, expenses, salaries) and Arena (live debates)
 - Price: depends on the size of the institution, calculated during a demo

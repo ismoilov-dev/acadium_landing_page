@@ -5,7 +5,7 @@ import vm from "node:vm";
 import { ABOUT, aboutPage } from "./about.mjs";
 
 const SITE = "https://acadium.uz";
-const UPDATED = "2027-01-01"; // sitemap lastmod: matn o'zgarganda yangilang
+const UPDATED = "2027-01-02"; // sitemap lastmod: matn o'zgarganda yangilang
 const LANGS = { uz: { path: "/", locale: "uz_UZ" }, ru: { path: "/ru/", locale: "ru_RU" }, en: { path: "/en/", locale: "en_US" } };
 
 const window = {};
@@ -36,11 +36,11 @@ function jsonLd(lang) {
       { "@type": "WebSite", "@id": `${SITE}/#site`, name: "Acadium", url: `${SITE}/`, inLanguage: Object.keys(LANGS), publisher: org },
       {
         "@type": "SoftwareApplication", name: "Acadium", url, inLanguage: lang, description: word(lang, "meta.description"),
-        applicationCategory: "BusinessApplication", operatingSystem: "Web, Android 7.0+", image: `${SITE}/og-${lang}.png`, publisher: org,
+        applicationCategory: "EducationalApplication", operatingSystem: "Web, Android 7.0+", image: `${SITE}/og-${lang}.png`, publisher: org,
       },
       {
         "@type": "FAQPage", url, inLanguage: lang,
-        mainEntity: [0, 1, 2, 3, 4, 5].map((i) => ({
+        mainEntity: [0, 6, 1, 2, 3, 4, 5].map((i) => ({
           "@type": "Question", name: word(lang, `faq.q${i}`), acceptedAnswer: { "@type": "Answer", text: word(lang, `faq.a${i}`) },
         })),
       },
